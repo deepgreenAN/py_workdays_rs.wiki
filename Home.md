@@ -1,1 +1,1 @@
-Welcome to the py_workdays_rs wiki!
+- [速度を計測](https://github.com/deepgreenAN/py_workdays_rs/wiki/%E9%80%9F%E5%BA%A6%E3%82%92%E8%A8%88%E6%B8%AC)
